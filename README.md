@@ -17,4 +17,4 @@
 - 🔌 **[CodexBar](https://github.com/steipete/CodexBar/pull/2085)** — My KDE widget is listed in the upstream README as a community integration.
   
 ## Find me
-[![X](https://img.shields.io/badge/-umothegreat-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/umothegreat) [![LinkedIn](https://img.shields.io/badge/-Umut_Erdem-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/umut-erdem/) [![Email](https://img.shields.io/badge/-Email-6D4AFF?style=flat-square&logo=protonmail&logoColor=white)](mailto:umut.erdem@protonmail.com)
+[![X](https://img.shields.io/badge/-umothegreat-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/umothegreat)  [![Email](https://img.shields.io/badge/-Email-6D4AFF?style=flat-square&logo=protonmail&logoColor=white)](mailto:umut.erdem@protonmail.com)
