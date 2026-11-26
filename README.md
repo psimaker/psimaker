@@ -6,7 +6,6 @@
 ## Start here
 - 📝 **[VaultSync](https://github.com/psimaker/vaultsync)** — Your Obsidian vault, synced to your iPhone. SwiftUI meets Go and Syncthing. **[On the App Store.](https://apps.apple.com/app/vaultsync/id6761845197)**
 - 🎛️ **[CodexBar for KDE](https://github.com/psimaker/codexbar-plasmoid)** — Your AI coding quotas, one glance away. A Plasma 6 widget powered by the CodexBar CLI.
-- 🔎 **[LOOGI](https://github.com/psimaker/loogi)** — My own corner of web search. Built on SearXNG, with a custom theme and curated engines.
   
 ## Under the hood
 - 🏠 **[Homelab](https://github.com/psimaker/homelab)** — The self-hosted side of things: Docker Compose stacks, reverse proxies and network configuration. Public reference snapshot; the live setup stays private.
